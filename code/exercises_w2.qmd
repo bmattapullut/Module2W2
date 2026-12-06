@@ -272,7 +272,7 @@ sal_sum |>
 ```
 
 
-####fill in description for salinity graph
+
 
 ### Turbidity
 
@@ -297,7 +297,7 @@ turb_sum |>
 ```
 
 
-####fill in description for turbidity graph
+
 
 ### Recreating salinity graph to be publication ready 
 
