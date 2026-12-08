@@ -1,6 +1,6 @@
 ---
 
-### 3. `Module2W2` (`README.md`) — R for Marine Science: Workshop 2 & Exercises
+### `Module2W2` (`README.md`) — R for Marine Science: Workshop 2 & Exercises
 
 ```markdown
 # Module2W2: R for Marine Science — Workshop 2 & Exercises
